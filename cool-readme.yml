@@ -1,7 +1,7 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: WawaDevX
 count:
-  private: true
+  private: false
   orgs: true
 look:
   style: classic
